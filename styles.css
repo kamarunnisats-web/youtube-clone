@@ -1,0 +1,253 @@
+
+p{
+    font-family: Arial;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+body{
+    font-family: Arial;
+    margin: 0;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 24px;
+    background-color: white;
+    height: 1050px;
+}
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 100;
+    background-color: white;
+    border-bottom-width:0px;
+    border-bottom-style: none;
+    border-bottom-color: rgb(228,228,228);
+
+}
+.left-section{
+    display: flex;
+    align-items: center;
+}
+.hamburger-icon{
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.youtube-logo{
+    height: 55px;
+    font-size: 10px;
+}
+.middle-section{
+    flex: 1;
+    margin-left: 70px;
+    margin-right :35px; 
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+}
+.search-bar{
+    flex: 1;
+    height: 36px;
+    font-size: 16px;
+    padding-left: 10px;
+    border-width: 1px;
+    border-color: rgb(192,192,192);
+    border-radius: 18px;
+    box-shadow: inset 1px 2px 3px,rgba(0,0,0,0.05);
+    width: 200px;
+}
+.search-bar::placeholder{
+    font-size: 16px;
+}
+.search-button{
+    height: 36px;
+    width: 60px;
+    border-radius: 40px;
+    background-color: rgb(244, 243, 243);
+    border-width: 1px;
+    border-style: solid;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-color: rgb(192,192,192);
+    margin-left:-35px ;
+    margin-right: 20px;
+}
+.search-button,
+.voice-search-button{
+    display: flex;
+    border-radius: 18px;
+    justify-content: center;
+    align-items:center;
+    position: relative;
+
+}
+    
+.search-button .tooltip,
+.voice-search-button .tooltip{
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip{
+    opacity: 1;
+}
+.search-icon{
+    height: 25px;
+    
+}
+.voice-search-button{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: none;
+    padding-left: 20px;
+    background-color: rgb(245,245,245);
+}
+.voice-search-icon{
+    height: 24px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-right: 12px;
+    
+}
+.right-section{
+    width: 180px;
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-shrink: 0;
+}
+.create-button{
+    width: 100px;
+    height: 40px;
+    display: flex;
+    border-radius: 25px;
+    align-items: center;
+    border-width: 0px;
+    padding-left: 20px;
+}
+.create-text{
+    font-weight: bold;
+}
+.create{
+    height: 24px;
+    border-color: gray;
+    padding-right: 10px;
+}
+.bell-icon-container{
+    position: relative;
+}
+.bell{
+    height: 24px;
+}
+.account{
+    height: 32px;
+    border-radius: 16px;
+}
+
+.sidebar{
+    position: fixed;
+    left: 0px;
+    bottom: 0px;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+.sidebar-link{
+   
+    height: 74px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    font-weight: bold;
+}
+.sidebar-link:hover{
+     background-color: lightgray;
+
+}
+.sidebar-link img{
+    height: 24px;
+    margin-bottom: 4px;
+}
+.sidebar-link div{
+       font-size: 10px;
+}
+
+
+
+
+
+.thumbnail{
+    width: 100%;
+    border-radius: 10px;
+}
+.video-title{
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    margin-bottom: 10px;
+    fon
+}
+
+.video-info-grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+.profile-picture{
+    width: 36px;
+    border-radius: 50px;
+}
+.thumbnail-row{
+    margin-bottom: 8px;
+    position: relative;
+}
+.video-author,.video-stats{
+    font-size: 12px;
+    color: rgb(96,96,96);
+}
+.video-author{
+    margin-bottom: 4px;
+}
+.video-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+
+.video-time{
+    font-size: 12px;
+    font-weight: 500;
+    padding:4px;
+    border-radius: 2px;
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+}
